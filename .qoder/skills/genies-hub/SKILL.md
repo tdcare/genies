@@ -77,6 +77,7 @@ description: "Genies framework unified skill hub. Use when you need to find the 
 |-------|------|----------|
 | `genies-usage` | 框架整体使用指南 | 框架全貌、DDD+Dapr集成、各crate协同、完整配置 |
 | `genies-ddd-microservice` | DDD微服务开发指南 | Java DDD四层→Rust映射、聚合根设计、项目结构、迁移指南 |
+| `genies-project-layout` | 多端项目目录规范 | 仓库按端分目录、单服务单 crate、BC 目录化、DDD 四层落位、结构反例 |
 | `api-conventions` | 前后端接口规范 | 字段命名、日期格式、响应模型、分页、错误处理、ID策略 |
 | `gateway-dev-proxy` | Gateway/Proxy开发代理 | nginx反向代理、servlet_path路由分发、本地开发环境配置 |
 
@@ -155,6 +156,7 @@ description: "Genies framework unified skill hub. Use when you need to find the 
 
 | 开发场景 | 推荐加载的 Skill |
 |----------|-----------------|
+| 新建项目 / 目录规划 | `genies-project-layout`, `genies-ddd-microservice`, `config-usage` |
 | 新建微服务 | `genies-ddd-microservice`, `genies-usage`, `config-usage`, `context-usage` |
 | 添加认证/权限 | `auth-usage`, `auth-admin-usage`, `derive-usage` (casbin宏) |
 | 数据库操作 | `rbatis-usage`, `flyway-usage`, `context-usage` |
